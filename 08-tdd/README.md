@@ -19,24 +19,26 @@
 Из корня репозитория (или в любой папке):
 
 ```bash
-# 1. Создать solution и исходный проект
-dotnet new sln -n MyTddPractice
+# 1. Создать исходный проект
 dotnet new classlib -n EmailValidator -o src -f net8.0
-dotnet sln add src/EmailValidator/EmailValidator.csproj
 
 # 2. Создать тестовый проект (шаблон nunit уже включает NUnit,
 #    NUnit3TestAdapter и Microsoft.NET.Test.Sdk)
 dotnet new nunit -n EmailValidator.Tests -o tests -f net8.0
+
+# 3. Добавить оба проекта в решение репозитория (отдельный sln
+#    не нужен — решение уже есть в корне)
+dotnet sln add src/EmailValidator/EmailValidator.csproj
 dotnet sln add tests/EmailValidator.Tests/EmailValidator.Tests.csproj
 
-# 3. Связать тесты с исходным кодом
+# 4. Связать тесты с исходным кодом
 dotnet add tests/EmailValidator.Tests/EmailValidator.Tests.csproj \
     reference src/EmailValidator/EmailValidator.csproj
 
-# 4. (если нужны моки) добавить Moq
+# 5. (если нужны моки) добавить Moq
 dotnet add tests/EmailValidator.Tests/EmailValidator.Tests.csproj package Moq
 
-# 5. Запуск
+# 6. Запуск
 dotnet test
 ```
 
