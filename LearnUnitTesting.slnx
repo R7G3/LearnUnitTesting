@@ -1,58 +1,79 @@
 <Solution>
-  <Folder Name="/01-simple-tests/" />
+  <Folder Name="/01-simple-tests/">
+    <File Path="01-simple-tests/README.md" />
+  </Folder>
   <Folder Name="/01-simple-tests/src/">
     <Project Path="01-simple-tests/src/SimpleTests.csproj" />
   </Folder>
   <Folder Name="/01-simple-tests/tests/">
     <Project Path="01-simple-tests/tests/SimpleTests.Tests.csproj" />
   </Folder>
-  <Folder Name="/02-edge-cases/" />
+  <Folder Name="/02-edge-cases/">
+    <File Path="02-edge-cases/README.md" />
+  </Folder>
   <Folder Name="/02-edge-cases/src/">
     <Project Path="02-edge-cases/src/EdgeCases.csproj" />
   </Folder>
   <Folder Name="/02-edge-cases/tests/">
     <Project Path="02-edge-cases/tests/EdgeCases.Tests.csproj" />
   </Folder>
-  <Folder Name="/03-dependencies/" />
+  <Folder Name="/03-dependencies/">
+    <File Path="03-dependencies/README.md" />
+  </Folder>
   <Folder Name="/03-dependencies/src/">
     <Project Path="03-dependencies/src/Dependencies.csproj" />
   </Folder>
   <Folder Name="/03-dependencies/tests/">
     <Project Path="03-dependencies/tests/Dependencies.Tests.csproj" />
   </Folder>
-  <Folder Name="/04-stubs/" />
+  <Folder Name="/04-stubs/">
+    <File Path="04-stubs/README.md" />
+  </Folder>
   <Folder Name="/04-stubs/src/">
     <Project Path="04-stubs/src/Stubs.csproj" />
   </Folder>
   <Folder Name="/04-stubs/tests/">
     <Project Path="04-stubs/tests/Stubs.Tests.csproj" />
   </Folder>
-  <Folder Name="/05-fakes/" />
+  <Folder Name="/05-fakes/">
+    <File Path="05-fakes/README.md" />
+  </Folder>
   <Folder Name="/05-fakes/src/">
     <Project Path="05-fakes/src/Fakes.csproj" />
   </Folder>
   <Folder Name="/05-fakes/tests/">
     <Project Path="05-fakes/tests/Fakes.Tests.csproj" />
   </Folder>
-  <Folder Name="/06-mocks/" />
+  <Folder Name="/06-mocks/">
+    <File Path="06-mocks/README.md" />
+  </Folder>
   <Folder Name="/06-mocks/src/">
     <Project Path="06-mocks/src/Mocks.csproj" />
   </Folder>
   <Folder Name="/06-mocks/tests/">
     <Project Path="06-mocks/tests/Mocks.Tests.csproj" />
   </Folder>
-  <Folder Name="/07-contract-tests/" />
+  <Folder Name="/07-contract-tests/">
+    <File Path="07-contract-tests/README.md" />
+  </Folder>
   <Folder Name="/07-contract-tests/src/">
     <Project Path="07-contract-tests/src/ContractTests.csproj" />
   </Folder>
   <Folder Name="/07-contract-tests/tests/">
     <Project Path="07-contract-tests/tests/ContractTests.Tests.csproj" />
   </Folder>
-  <Folder Name="/09-legacy-refactor/" />
+  <Folder Name="/08-tdd/">
+    <File Path="08-tdd/README.md" />
+  </Folder>
+  <Folder Name="/09-legacy-refactor/">
+    <File Path="09-legacy-refactor/README.md" />
+  </Folder>
   <Folder Name="/09-legacy-refactor/src/">
     <Project Path="09-legacy-refactor/src/LegacyRefactor.csproj" />
   </Folder>
-  <Folder Name="/10-test-smells/" />
+  <Folder Name="/10-test-smells/">
+    <File Path="10-test-smells/README.md" />
+  </Folder>
   <Folder Name="/10-test-smells/src/">
     <Project Path="10-test-smells/src/TestSmells.csproj" />
   </Folder>
